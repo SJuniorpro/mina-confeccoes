@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mina · Moda masculina no Centro de Manaus</title>
+<meta name="description" content="Camisetas, polos, regatas, bonés e mochilas de grandes marcas. Monte o pedido e mande no WhatsApp da Mina, na Guilherme Moreira, 296, Centro de Manaus.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0b0d">
+<meta property="og:title" content="Mina · O corre acontece aqui">
+<meta property="og:description" content="Escolha as peças, monte o pedido e mande no WhatsApp da loja.">
+<meta property="og:image" content="https://sjuniorpro.github.io/mina-confeccoes/img/mascote.jpg">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&family=Graduate&family=Sedgwick+Ave+Display&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="fechada">
+
+<div class="loader" id="loader" role="status" aria-label="Abrindo a loja">
+  <div class="l-porta">
+    <div class="l-logo"><img src="img/mascote.jpg" alt="Mina"></div>
+    <p class="l-txt">Subindo a porta<i></i></p>
+    <div class="l-barra"><span></span></div>
+  </div>
+</div>
+
+<header class="head" id="head">
+  <a href="#topo" class="h-logo"><img src="img/logo.png" alt="Mina"></a>
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a href="#arara">Peças</a><a href="#video">Ver por vídeo</a><a href="#loja">A loja</a>
+  </nav>
+  <span class="status" data-status></span>
+  <button class="sac" id="bagBtn">Sacola <b id="count">0</b></button>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+<main id="topo">
+<section class="hero">
+  <div class="h-grid">
+    <div class="h-txt">
+      <p class="tag">Centro de Manaus</p>
+      <h1><span><b>O corre</b></span><span><b>acontece</b></span><span><b>aqui.</b></span></h1>
+      <p class="h-sub">Peças masculinas de grandes marcas, com um ótimo preço. Escolha por aqui, monte o pedido e mande direto no WhatsApp da loja.</p>
+      <div class="h-cta"><a class="btn amar" href="#arara">Ver as peças</a><a class="btn vaz" href="#video">Ver por vídeo</a></div>
+    </div>
+    <div class="h-vit"><div class="h-foto"><img src="img/hero.jpg" alt="Homem de boné e regata na frente de um muro grafitado"></div></div>
+    <div class="h-ban"><div class="banner"><i></i><i></i><img src="img/mascote.jpg" alt="Mascote da Mina, de bandana e bigode"></div></div>
+  </div>
+</section>
+
+<section class="marcas" aria-label="Marcas da loja"><div class="m-trilho" id="marcas"></div></section>
+
+<section class="arara" id="arara">
+  <div class="a-top rv">
+    <h2>Escolhe tua peça</h2>
+    <p>Toque na peça, marque o tamanho e jogue na sacola. No fim, o pedido chega montado no WhatsApp da Mina.</p>
+  </div>
+  <div class="a-corpo">
+    <aside class="dep" id="dep" aria-label="Departamentos"></aside>
+    <div class="deps" id="deps"></div>
+  </div>
+</section>
+
+<section class="video" id="video">
+  <div class="v-txt rv">
+    <p class="tag">Do jeito que a Mina já atende</p>
+    <h2>Quer ver<br>de perto?<br><em>Chama no vídeo.</em></h2>
+    <p class="v-sub">Separe na sacola o que chamou tua atenção e peça uma chamada de vídeo. O vendedor já pega o celular sabendo quais peças mostrar.</p>
+    <ol>
+      <li><b>Separe</b><span>Junte as peças e os tamanhos na sacola.</span></li>
+      <li><b>Chame</b><span>Toque em “Ver por vídeo” e mande a lista.</span></li>
+      <li><b>Feche</b><span>Gostou? Combine o pagamento e a entrega.</span></li>
+    </ol>
+    <button class="btn amar" id="vBtn">Pedir chamada de vídeo</button>
+  </div>
+  <div class="v-cel rv" aria-hidden="true">
+    <div class="cel">
+      <img src="img/video.jpg" alt="">
+      <div class="cel-top"><b>Mina</b><span id="cron">00:12</span></div>
+      <div class="cel-peca"><img src="img/p-listrada.jpg" alt=""><div><b>Camisa Listrada</b><span>Tamanho G · na tua lista</span></div></div>
+      <div class="cel-bts"><i></i><i></i><i class="off"></i></div>
+    </div>
+    <span class="rabisco">mostra essa aí!</span>
+  </div>
+</section>
+
+<section class="falas">
+  <h2 class="rv">Quem compra,<br>volta.</h2>
+  <div class="f-lista">
+    <blockquote class="rv"><p>“Só compro roupas aqui. Produtos de ótima qualidade.”</p><cite>David Larrat, no Google</cite></blockquote>
+    <blockquote class="rv"><p>“Roupas lindas, atendimento excelente e um precinho que cabe no seu bolso.”</p><cite>Williams Cardoso, no Google</cite></blockquote>
+    <blockquote class="rv"><p>“Proprietário gente boa, os vendedores sangue bom, e roupas de qualidade.”</p><cite>Antonio Marcos, no Google</cite></blockquote>
+  </div>
+</section>
+
+<section class="loja" id="loja">
+  <div class="lj-foto"><img src="img/porta.jpg" alt="Homem de moletom vermelho na frente de uma porta de aço" loading="lazy"></div>
+  <div class="lj-txt rv">
+    <h2>A porta fecha.<br>O site não.</h2>
+    <p class="lj-st" data-status></p>
+    <dl>
+      <div><dt>Endereço</dt><dd>Rua Guilherme Moreira, 296<br>Centro, Manaus</dd></div>
+      <div><dt>Horário</dt><dd>Segunda a sábado<br>das 9h às 17h</dd></div>
+      <div><dt>Entrega</dt><dd>Fazemos delivery.<br>Combine no WhatsApp.</dd></div>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/mina_confeccoes/" target="_blank" rel="noopener">@mina_confeccoes</a></dd></div>
+    </dl>
+    <div class="h-cta"><a class="btn preto" href="https://www.google.com/maps/search/?api=1&query=Mina+Rua+Guilherme+Moreira+296+Centro+Manaus" target="_blank" rel="noopener">Como chegar</a><a class="btn zap" href="https://wa.me/5592994970592" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+  </div>
+</section>
+</main>
+
+<footer class="pe"><img src="img/logo.png" alt="Mina"><p>Prévia criada pela SJ · fotos e preços ilustrativos</p></footer>
+
+<button class="flut" id="floatBag"><span>Ver sacola</span><b id="count2">0</b></button>
+<div class="veu" id="veil"></div>
+
+<aside class="gav" id="drawer" role="dialog" aria-label="Sacola" inert>
+  <div class="g-top"><h3>Tua sacola</h3><button data-close aria-label="Fechar">×</button></div>
+  <div class="g-list" id="dList"></div>
+  <div class="g-pe"><p>Total <b id="dTot">R$ 0,00</b></p><button class="btn zap" id="send">Mandar pedido no WhatsApp</button><button class="btn vaz" id="sendV">Ver essas peças por vídeo</button></div>
+</aside>
+
+<div class="ficha" id="modal" role="dialog" aria-modal="true" aria-labelledby="mNome" inert>
+  <div class="fi-in">
+    <button class="fi-x" data-close aria-label="Fechar">×</button>
+    <div class="fi-img"><img id="mImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""></div>
+    <div class="fi-txt">
+      <p class="fi-cat" id="mCat"></p><h3 id="mNome"></h3><p class="fi-preco" id="mPreco"></p><p id="mDesc"></p>
+      <p class="fi-lbl">Tamanho</p><div class="tams" id="mSizes"></div>
+      <button class="btn amar" id="mAdd">Pôr na sacola</button>
+      <button class="lnk" id="mVid">Quero ver essa por vídeo</button>
+    </div>
+  </div>
+</div>
+<div class="aviso" id="toast" role="status"></div>
+<script src="main.js"></script>
+</body>
+</html>
